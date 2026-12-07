@@ -1,0 +1,7 @@
+#!/usr/bin/env bash
+set -e
+echo "Запуск flutter analyze"
+flutter analyze
+echo "Запуск flutter test"
+flutter test
+echo "Проверки пройдены"
