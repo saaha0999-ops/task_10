@@ -1,0 +1,4 @@
+storePassword=ПАРОЛЬ_ХРАНИЛИЩА
+keyPassword=ПАРОЛЬ_КЛЮЧА
+keyAlias=upload
+storeFile=/абсолютный/путь/к/upload-keystore.jks

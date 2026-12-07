@@ -1,0 +1,6 @@
+{
+"@@locale": "en",
+"appTitle": "Store",
+"cartItems": "{count, plural, one{{count} item} other{{count} items}}",
+"@cartItems": {"placeholders": {"count": {"type": "int"}}}
+}

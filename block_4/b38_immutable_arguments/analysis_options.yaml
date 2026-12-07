@@ -1,0 +1,6 @@
+include: package:flutter_lints/flutter.yaml
+linter:
+  rules:
+    parameter_assignments: true
+    prefer_final_parameters: true
+    prefer_final_locals: true
